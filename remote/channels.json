@@ -323,6 +323,12 @@
           "category": "Other"
         },
         {
+          "name": "Alfath Sonnah TV (1080p)",
+          "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
           "name": "ATVSat (1080p) [Not 24/7]",
           "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8",
           "logo": "",
