@@ -347,6 +347,18 @@
           "category": "Other"
         },
         {
+          "name": "DMC (720p)",
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
+          "name": "DMC Drama (720p)",
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
           "name": "El Radio 9090 FM (480p)",
           "url": "https://9090video.mobtada.com/hls/stream.m3u8",
           "logo": "",
