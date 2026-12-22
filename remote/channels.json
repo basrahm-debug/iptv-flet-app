@@ -342,19 +342,19 @@
         },
         {
           "name": "CBC (Egypt) (1080p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
           "logo": "",
           "category": "Other"
         },
         {
-          "name": "CBC Drama (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+          "name": "CBC Drama (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
           "logo": "",
           "category": "Other"
         },
         {
-          "name": "CBC Sofra (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
+          "name": "CBC Sofra (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -365,14 +365,14 @@
           "category": "Other"
         },
         {
-          "name": "DMC (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+          "name": "DMC (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
           "logo": "",
           "category": "Other"
         },
         {
-          "name": "DMC Drama (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+          "name": "DMC Drama (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -390,7 +390,7 @@
         },
         {
           "name": "Extra Live (1080p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -401,8 +401,8 @@
           "category": "Other"
         },
         {
-          "name": "Hya TV (576p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
+          "name": "Hya TV (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -449,8 +449,8 @@
           "category": "Other"
         },
         {
-          "name": "Mix Bel Araby (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
+          "name": "Mix Bel Araby (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -461,8 +461,8 @@
           "category": "Other"
         },
         {
-          "name": "Mix One (576p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
+          "name": "Mix One (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -532,13 +532,13 @@
         },
         {
           "name": "Al Qahera News (1080p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
           "logo": "",
           "category": "News"
         },
         {
           "name": "Extra News (1080p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
           "logo": "",
           "category": "News"
         }
