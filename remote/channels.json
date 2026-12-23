@@ -192,7 +192,7 @@
         },
         {
           "name": "MBC Mood (1080p)",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
           "logo": "",
           "category": "Other"
         },
@@ -336,7 +336,7 @@
         },
         {
           "name": "BBC Earth Middle East (720p)",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
+          "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
           "logo": "",
           "category": "Other"
         },
