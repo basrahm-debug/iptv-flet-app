@@ -317,6 +317,18 @@
           "category": "Other"
         },
         {
+          "name": "Al Kahera Wal Nas 2 (576p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
+          "name": "Al Kahera Wal Nas (576p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
           "name": "Al Masriyah (1080p)",
           "url": "http://185.9.2.18/chid_247/index.m3u8",
           "logo": "",
@@ -481,6 +493,12 @@
         {
           "name": "Rotana Cinema Egypt (1080p) [Geo-blocked]",
           "url": "#EXTVLCOPT:http-referrer=https://rotana.net/",
+          "logo": "",
+          "category": "Other"
+        },
+        {
+          "name": "TeN (576p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8",
           "logo": "",
           "category": "Other"
         },
