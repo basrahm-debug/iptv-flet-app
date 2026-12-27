@@ -507,6 +507,12 @@
           "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
           "logo": "",
           "category": "Other"
+        },
+        {
+          "name": "Zee Alwan Egypt (576p)",
+          "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
+          "logo": "",
+          "category": "Other"
         }
       ]
     },
