@@ -143,6 +143,12 @@
           "category": "Other"
         },
         {
+          "name": "Imam Hussein TV2 Arabic (1080p)",
+          "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
           "name": "Iqraa Africa & Europe (1080p)",
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
           "logo": "",
@@ -355,6 +361,12 @@
         {
           "name": "Huda TV (720p) [Not 24/7]",
           "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
+          "name": "Imam Hussein TV2 Arabic (1080p)",
+          "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
           "logo": "",
           "category": "Other"
         },
