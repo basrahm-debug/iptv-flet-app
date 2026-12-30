@@ -173,6 +173,12 @@
           "category": "Other"
         },
         {
+          "name": "M+ (1080p)",
+          "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
+          "logo": "",
+          "category": "Other"
+        },
+        {
           "name": "Majid Al Mohandis (1080p)",
           "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
           "logo": "",
